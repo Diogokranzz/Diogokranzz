@@ -1,4 +1,4 @@
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=26&pause=1000&color=00FF00&center=true&vCenter=true&width=600&lines=Oi%2C+eu+sou+o+Diogo;Backend+Developer+%7C+Python+%E2%80%A2+TypeScript+%E2%80%A2+C%23;Construindo+APIs+seguras+e+sistemas+reais;Estagi%C3%A1rio+de+TI+%40+Bayer)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=26&pause=1000&color=00FF00&center=true&vCenter=true&width=600&lines=Oi%2C+eu+sou+o+Diogo;Backend+Developer;Python+%E2%80%A2+TypeScript+%E2%80%A2+C%23;Construindo+APIs+seguras;Estagi%C3%A1rio+de+TI+%40+Bayer)](https://git.io/typing-svg)
 
 *"Transformando café e curiosidade em APIs, dados e sistemas seguros."*
 
